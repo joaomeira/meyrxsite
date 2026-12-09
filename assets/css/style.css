@@ -1,50 +1,44 @@
 /* ==========================================================================
    MEYRX — folha de estilo única do site
-   Mobile first · tema claro/escuro automático · sem dependências externas
+   Mobile first · identidade do cartão MEYRX · sem dependências externas
    ========================================================================== */
 
-:root {
-  color-scheme: light dark;
-
-  --bg: #ffffff;
-  --bg-soft: #f5f6fa;
-  --surface: #ffffff;
-  --text: #14161f;
-  --text-muted: #4a5068;
-  --border: #e2e5ee;
-  --accent: #4b3fd6;
-  --accent-strong: #3a2fb8;
-  --accent-contrast: #ffffff;
-  --accent-soft: #ecebff;
-  --todo-bg: #fff3b0;
-  --todo-text: #5c4300;
-  --todo-border: #e0b400;
-  --shadow: 0 1px 2px rgb(20 22 31 / 0.06), 0 8px 24px rgb(20 22 31 / 0.06);
-
-  --radius: 14px;
-  --radius-sm: 8px;
-  --max: 72rem;
-  --max-text: 46rem;
-  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/space-grotesk-latin.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0e0f15;
-    --bg-soft: #151722;
-    --surface: #181a26;
-    --text: #eceef6;
-    --text-muted: #a9aec4;
-    --border: #2a2d3d;
-    --accent: #9a92ff;
-    --accent-strong: #b7b1ff;
-    --accent-contrast: #0e0f15;
-    --accent-soft: #232046;
-    --todo-bg: #4a3b00;
-    --todo-text: #ffe680;
-    --todo-border: #b38f00;
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.3);
-  }
+/* Identidade MEYRX (a mesma do cartão de visita): grafite, névoa e limão. Um tema só. */
+:root {
+  color-scheme: dark;
+
+  --lima: #ccff00;
+  --grafite: #0f1318;
+
+  --bg: var(--grafite);
+  --bg-soft: #13181e;
+  --surface: #161b21;
+  --text: #e8ecef;
+  --text-muted: #9aa4ae;
+  --border: #262d35;
+  --accent: var(--lima);
+  --accent-strong: var(--lima);
+  --accent-contrast: var(--grafite);
+  --accent-soft: #1c2410;
+  --todo-bg: #4a3b00;
+  --todo-text: #ffe680;
+  --todo-border: #b38f00;
+  --shadow: none;
+
+  --radius: 6px;
+  --radius-sm: 4px;
+  --max: 72rem;
+  --max-text: 46rem;
+  --font: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 /* ---------- Base ---------- */
@@ -765,3 +759,96 @@ tr:last-child td {
 .card .actions { margin-top: auto; }
 .card .actions .btn { margin-top: 0; }
 img.app-card__icon { background: none; padding: 0; }
+
+/* ==========================================================================
+   Identidade MEYRX
+   ========================================================================== */
+
+h1, h2, h3 { letter-spacing: -0.01em; }
+
+/* Logo: monograma do cartão (traço em limão, terminais nas pontas) + MEYRX */
+.brand svg { width: 150px; }
+.site-footer .brand svg { width: 124px; }
+.logo-trace { stroke: var(--lima); }
+.logo-hole { fill: var(--bg); stroke: var(--lima); }
+.logo-pad { fill: var(--lima); }
+.logo-pad-in { fill: var(--bg); }
+.logo-word { font-family: var(--font); font-weight: 700; letter-spacing: 0.12em; }
+
+.site-header { background: var(--bg); border-bottom-color: var(--border); }
+.site-nav a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--lima); }
+
+/* Rótulo pequeno das páginas internas: um terminal do circuito, sem caixa-alta */
+.eyebrow {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--lima);
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.95rem;
+}
+
+/* Cada grupo de projetos começa num terminal, como os do monograma */
+.section-header h2 { display: flex; align-items: center; gap: 0.7rem; }
+.section-header h2::before {
+  content: "";
+  flex: none;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  border: 0.22rem solid var(--lima);
+  background: var(--bg);
+}
+
+/* Topo = frente do cartão: limão chapado e o monograma gigante cortado na borda */
+.hero--cartao {
+  position: relative;
+  overflow: hidden;
+  background: var(--lima);
+  color: var(--grafite);
+  padding-block: 72vw 3.5rem;
+}
+.hero-monograma {
+  position: absolute;
+  top: -6vw;
+  right: -16vw;
+  width: 78vw;
+  height: auto;
+}
+.hero-monograma .m-trace { stroke: var(--grafite); }
+.hero-monograma .m-hole { fill: var(--lima); stroke: var(--grafite); }
+.hero-monograma .m-pad { fill: var(--grafite); }
+.hero-monograma .m-pad-in { fill: var(--lima); }
+.hero--cartao .container { position: relative; }
+.hero-marca {
+  margin: 0 0 0.25rem;
+  font-size: clamp(2.6rem, 9vw, 5.5rem);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1;
+}
+.hero-ramo { margin: 0 0 2rem; font-weight: 700; letter-spacing: 0.04em; }
+.hero--cartao h1 { color: var(--grafite); max-width: 16ch; font-size: clamp(1.7rem, 4.2vw, 2.6rem); line-height: 1.15; }
+.hero--cartao .lead { color: #2b3410; max-width: 34rem; }
+.hero--cartao .btn--primary { background: var(--grafite); color: var(--lima); border-color: var(--grafite); }
+.hero--cartao .btn--primary:hover { background: #262d35; color: var(--lima); }
+.hero--cartao .btn--ghost { color: var(--grafite); border-color: var(--grafite); background: transparent; }
+.hero--cartao .btn--ghost:hover { background: var(--grafite); color: var(--lima); }
+.hero--cartao a:focus-visible { outline-color: var(--grafite); }
+
+@media (min-width: 48rem) {
+  .hero--cartao { padding-block: 6rem 5.5rem; }
+  .hero-monograma { top: -9rem; right: -7rem; width: min(52vw, 46rem); }
+  .hero--cartao .container > * { max-width: 34rem; }
+}
+
+/* Cartões: superfície grafite, linha fina, sem sombra */
+.card { box-shadow: none; }
+.app-card__icon { background: var(--lima); color: var(--grafite); border-radius: var(--radius); }
+.app-card__tag { background: none; padding: 0; color: var(--text-muted); }
+.btn--primary { color: var(--grafite); }
+.btn--primary:hover { background: #b8e600; color: var(--grafite); }
+.btn--ghost { border-color: var(--border); color: var(--text); }
+.btn--ghost:hover { border-color: var(--lima); color: var(--lima); background: transparent; }
+.btn { border-radius: var(--radius); }

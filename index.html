@@ -7,8 +7,7 @@
   <meta name="description" content="MEYRX desenvolve sistemas web, apps para Android e plugins para Ulanzi Deck. Conheça o Ordo, o Mensalix e os plugins.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://meyrx.com.br/">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e0f15" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0f1318">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="MEYRX">
@@ -24,10 +23,14 @@
   <header class="site-header">
     <div class="container">
       <a class="brand" href="/" aria-label="MEYRX, página inicial">
-        <svg viewBox="0 0 172 48" width="132" height="37" aria-hidden="true" focusable="false">
-          <rect class="logo-mark" x="0" y="4" width="40" height="40" rx="10"/>
-          <path class="logo-m" d="M10 33V16l10 10 10-10v17" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <text x="52" y="35" fill="currentColor" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="2">MEYRX</text>
+        <svg viewBox="0 0 196 48" width="150" height="37" aria-hidden="true" focusable="false">
+          <g transform="scale(0.4)">
+            <path class="logo-trace" d="M24 98 V28 L60 64 L96 28 V98" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle class="logo-hole" cx="60" cy="64" r="7" stroke-width="4"/>
+            <circle class="logo-pad" cx="24" cy="100" r="10"/><circle class="logo-pad-in" cx="24" cy="100" r="4"/>
+            <circle class="logo-pad" cx="96" cy="100" r="10"/><circle class="logo-pad-in" cx="96" cy="100" r="4"/>
+          </g>
+          <text class="logo-word" x="56" y="35" fill="currentColor" font-size="28">MEYRX</text>
         </svg>
       </a>
       <nav class="site-nav" aria-label="Principal">
@@ -42,9 +45,16 @@
   </header>
 
   <main id="conteudo">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero hero--cartao" aria-labelledby="hero-title">
+      <svg class="hero-monograma" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <path class="m-trace" d="M24 98 V28 L60 64 L96 28 V98" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle class="m-hole" cx="60" cy="64" r="7" stroke-width="4"/>
+        <circle class="m-pad" cx="24" cy="100" r="10"/><circle class="m-pad-in" cx="24" cy="100" r="4"/>
+        <circle class="m-pad" cx="96" cy="100" r="10"/><circle class="m-pad-in" cx="96" cy="100" r="4"/>
+      </svg>
       <div class="container">
-        <span class="eyebrow">Desenvolvedor de software</span>
+        <p class="hero-marca" aria-hidden="true">MEYRX</p>
+        <p class="hero-ramo">Elétrica e tecnologia</p>
         <h1 id="hero-title">Sistemas, apps e plugins simples, úteis e feitos com cuidado.</h1>
         <p class="lead">A MEYRX desenvolve sistemas web para empresas, aplicativos para Android e plugins para o Ulanzi Deck, com foco em usabilidade, desempenho e respeito à sua privacidade.</p>
         <div class="actions">
@@ -57,7 +67,6 @@
     <section class="section" aria-labelledby="sobre-title">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Sobre</span>
           <h2 id="sobre-title">Quem somos</h2>
           <p class="muted">A MEYRX é uma desenvolvedora de software independente, sediada em Betim - MG. Criamos software que resolve problemas do dia a dia, com transparência sobre como seus dados são tratados.</p>
         </div>
@@ -81,8 +90,7 @@
     <section class="section section--soft" id="projetos" aria-labelledby="sistemas-title">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Sistemas web</span>
-          <h2 id="sistemas-title">Para empresas</h2>
+          <h2 id="sistemas-title">Sistemas para empresas</h2>
         </div>
         <div class="grid grid--2">
           <article class="card app-card">
@@ -106,8 +114,8 @@
     <section class="section" id="apps" aria-labelledby="apps-title">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Google Play</span>
           <h2 id="apps-title">Apps para Android</h2>
+          <p class="muted">Na Google Play Store.</p>
         </div>
         <div class="grid grid--3">
           <!-- ============ CARD DE APP: duplique este bloco <article> para cada app ============ -->
@@ -131,7 +139,6 @@
     <section class="section section--soft" id="plugins" aria-labelledby="plugins-title">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Ulanzi Deck</span>
           <h2 id="plugins-title">Plugins para Ulanzi Studio</h2>
           <p class="muted">Para o Ulanzi Deck D200 e compatíveis, no Windows. Gratuitos e de código aberto, na Ulanzi Community Store. Projetos independentes, sem vínculo com a Ulanzi.</p>
         </div>
@@ -184,7 +191,6 @@
       <div class="container">
         <div class="grid grid--2">
           <div class="section-header">
-            <span class="eyebrow">Contato</span>
             <h2 id="contato-title">Fale com a MEYRX</h2>
             <p class="muted">Para suporte, parcerias, imprensa ou questões sobre privacidade, escreva para nós. Respondemos em até 5 dias úteis.</p>
             <div class="actions">
@@ -209,11 +215,15 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="/" aria-label="MEYRX, página inicial">
-            <svg viewBox="0 0 172 48" width="110" height="31" aria-hidden="true" focusable="false">
-              <rect class="logo-mark" x="0" y="4" width="40" height="40" rx="10"/>
-              <path class="logo-m" d="M10 33V16l10 10 10-10v17" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <text x="52" y="35" fill="currentColor" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="2">MEYRX</text>
-            </svg>
+            <svg viewBox="0 0 196 48" width="124" height="30" aria-hidden="true" focusable="false">
+          <g transform="scale(0.4)">
+            <path class="logo-trace" d="M24 98 V28 L60 64 L96 28 V98" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle class="logo-hole" cx="60" cy="64" r="7" stroke-width="4"/>
+            <circle class="logo-pad" cx="24" cy="100" r="10"/><circle class="logo-pad-in" cx="24" cy="100" r="4"/>
+            <circle class="logo-pad" cx="96" cy="100" r="10"/><circle class="logo-pad-in" cx="96" cy="100" r="4"/>
+          </g>
+          <text class="logo-word" x="56" y="35" fill="currentColor" font-size="28">MEYRX</text>
+        </svg>
           </a>
           <address>
             <p>CNPJ 65.304.058/0001-74</p>
