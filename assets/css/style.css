@@ -801,12 +801,12 @@ h1, h2, h3 { letter-spacing: -0.01em; }
   background: var(--bg);
 }
 
-/* Topo = frente do cartão: limão chapado e o monograma gigante cortado na borda */
+/* Topo: grafite, com o monograma gigante como circuito apagado e só os terminais acesos em limão */
 .hero--cartao {
   position: relative;
   overflow: hidden;
-  background: var(--lima);
-  color: var(--grafite);
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
   padding-block: 72vw 3.5rem;
 }
 .hero-monograma {
@@ -816,10 +816,10 @@ h1, h2, h3 { letter-spacing: -0.01em; }
   width: 78vw;
   height: auto;
 }
-.hero-monograma .m-trace { stroke: var(--grafite); }
-.hero-monograma .m-hole { fill: var(--lima); stroke: var(--grafite); }
-.hero-monograma .m-pad { fill: var(--grafite); }
-.hero-monograma .m-pad-in { fill: var(--lima); }
+.hero-monograma .m-trace { stroke: #1f2a0c; }
+.hero-monograma .m-hole { fill: var(--bg); stroke: var(--lima); }
+.hero-monograma .m-pad { fill: var(--lima); }
+.hero-monograma .m-pad-in { fill: var(--bg); }
 .hero--cartao .container { position: relative; }
 .hero-marca {
   margin: 0 0 0.25rem;
@@ -827,21 +827,34 @@ h1, h2, h3 { letter-spacing: -0.01em; }
   font-weight: 700;
   letter-spacing: 0.12em;
   line-height: 1;
+  color: var(--text);
 }
-.hero-ramo { margin: 0 0 2rem; font-weight: 700; letter-spacing: 0.04em; }
-.hero--cartao h1 { color: var(--grafite); max-width: 16ch; font-size: clamp(1.7rem, 4.2vw, 2.6rem); line-height: 1.15; }
-.hero--cartao .lead { color: #2b3410; max-width: 34rem; }
-.hero--cartao .btn--primary { background: var(--grafite); color: var(--lima); border-color: var(--grafite); }
-.hero--cartao .btn--primary:hover { background: #262d35; color: var(--lima); }
-.hero--cartao .btn--ghost { color: var(--grafite); border-color: var(--grafite); background: transparent; }
-.hero--cartao .btn--ghost:hover { background: var(--grafite); color: var(--lima); }
-.hero--cartao a:focus-visible { outline-color: var(--grafite); }
+.hero-ramo { margin: 0 0 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--lima); }
+.hero--cartao h1 { max-width: 20ch; font-size: clamp(1.7rem, 4.2vw, 2.6rem); line-height: 1.15; }
+.hero--cartao .lead { color: var(--text-muted); max-width: 34rem; }
 
 @media (min-width: 48rem) {
   .hero--cartao { padding-block: 6rem 5.5rem; }
   .hero-monograma { top: -9rem; right: -7rem; width: min(52vw, 46rem); }
   .hero--cartao .container > * { max-width: 34rem; }
 }
+
+/* Serviços: ícones do verso do cartão */
+.servico__icone { stroke: var(--lima); margin-bottom: 0.75rem; }
+.servico h3 { margin-top: 0; }
+.servicos__acao { margin-top: 2rem; align-items: center; }
+.selo-nr10 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.75rem 0.3rem 0.6rem;
+  border: 1.5px solid var(--lima);
+  border-radius: 999px;
+  color: var(--lima);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.selo-nr10 svg { stroke: var(--lima); }
 
 /* Cartões: superfície grafite, linha fina, sem sombra */
 .card { box-shadow: none; }
