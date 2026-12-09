@@ -865,3 +865,4 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .btn--ghost { border-color: var(--border); color: var(--text); }
 .btn--ghost:hover { border-color: var(--lima); color: var(--lima); background: transparent; }
 .btn { border-radius: var(--radius); }
+.page-header .app-card__head { margin-bottom: 0.5rem; } .page-header .app-card__head h1 { margin: 0; }
