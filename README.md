@@ -77,3 +77,7 @@ Cada `git push` na branch `main` publica o site automaticamente.
 ## Segurança
 
 O `_headers` aplica `Content-Security-Policy` restritiva (sem scripts ou estilos inline), HSTS, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` e `Permissions-Policy`. Se um dia você adicionar JavaScript ou recursos externos, ajuste a CSP.
+
+## Cache do CSS
+
+O `_headers` guarda `/assets/*` por 7 dias no navegador. Ao mudar o `style.css` (ou o favicon), aumente o `?v=` no `<link>` de **todas** as páginas (ex.: `style.css?v=3`), senão quem já visitou continua vendo o CSS antigo.
