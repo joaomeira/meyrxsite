@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mensalix.meyrx.com.br/sitemap.xml

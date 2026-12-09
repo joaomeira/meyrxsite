@@ -1,0 +1,8 @@
+# Páginas do Mensalix mudaram para o subdomínio dele (links antigos e Google Play continuam funcionando)
+/termos https://mensalix.meyrx.com.br/termos/ 301
+/termos/ https://mensalix.meyrx.com.br/termos/ 301
+/excluir-conta https://mensalix.meyrx.com.br/excluir-conta/ 301
+/excluir-conta/ https://mensalix.meyrx.com.br/excluir-conta/ 301
+/suporte https://mensalix.meyrx.com.br/suporte/ 301
+/suporte/ https://mensalix.meyrx.com.br/suporte/ 301
+/mensalix/* https://mensalix.meyrx.com.br/:splat 301

@@ -81,3 +81,12 @@ O `_headers` aplica `Content-Security-Policy` restritiva (sem scripts ou estilos
 ## Cache do CSS
 
 O `_headers` guarda `/assets/*` por 7 dias no navegador. Ao mudar o `style.css` (ou o favicon), aumente o `?v=` no `<link>` de **todas** as páginas (ex.: `style.css?v=3`), senão quem já visitou continua vendo o CSS antigo.
+
+## Mensalix (mensalix.meyrx.com.br)
+
+A pasta `mensalix/` é publicada por um segundo projeto do Cloudflare Pages, ligado a este mesmo repositório:
+
+- comando de build: `mkdir -p dist && cp -r mensalix/. dist/ && cp -r assets _headers dist/`
+- pasta de saída: `dist`
+
+O `_redirects` da raiz manda os endereços antigos (`/termos/`, `/excluir-conta/`, `/suporte/`) para o subdomínio.
